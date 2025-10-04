@@ -1,0 +1,268 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.7em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+ color: white; 
+  cursor: pointer;
+  transition: border-color 0.25s;
+  
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.card {
+  padding: 2em;
+}
+
+.color_boton
+{
+ background-color: #00dbbe;
+}
+
+/* estilo para el navegador */
+
+.Navbar {
+  height: 90;
+  background-color: #1a1e8a;
+  color : while;
+  max-width: 100%;
+}
+
+.Navbar_div {
+  margin: 0 25 0 25;
+  color: white; 
+  height: 90;
+}
+
+.logo_imagen {
+  position: relative;
+  height: 17; 
+  margin-left: 8;
+  top: 5;
+}
+
+.menu
+{
+  position: relative;
+  color: white; 
+  z-index: 1000; 
+  top: 5;
+
+}
+
+.banner
+{
+  z-index: 50;
+  position: relative;
+  background-color: rgba(26, 30, 138, 0.6);
+  color : while;
+  max-width: 100%;
+  height: 80;
+  justify-content: center; 
+  align-items: center;
+}
+
+.banner img
+{
+  position: relative;
+  height: 35; 
+  margin-right: 20;
+  top: 3;
+}
+
+.banner p
+{
+  font-size: 22px;
+}
+
+/* estilo para el slide */
+
+.slide 
+{
+  z-index: auto;
+  position: relative;
+  height: 750;
+  bottom: 78;
+}
+
+.slide_media
+{
+  height: 750;
+  background: linear-gradient(to right, #2426a3, #3939e6);
+}
+
+.slide_texto
+{
+  width: 700;
+  position: relative;
+  margin:  0 10 50 10;
+}
+
+.slide_texto p
+{
+  width: 700;
+  font-size: 50px;
+  text-align: left;
+}
+
+.slide_texto div 
+{
+  
+  margin: 40 0 0 0 ;
+}
+ 
+.slide_texto div button
+{
+  width: 250;
+  height: 70;
+  font-size: 18px;
+  text-align: center;
+  margin: 0 10 0 10;
+}
+
+.slide_img
+{
+  width: 780;
+  position: relative;
+  top: 42;
+}
+
+.slide_img img
+{
+  mim-width: 780;
+  position: absolute;
+ 
+}
+
+.slide_movil
+{
+  display: none;
+ 
+}
+
+.slide_web
+{
+  display: block;
+ 
+}
+
+/* Estilos para tablets y pantallas medianas */
+@media only screen and (min-width: 979px) and (max-width: 1500px) 
+{
+  
+.Navbar_div {
+  margin: 0 5 0 5;
+}
+
+.logo_imagen {
+  position: innerblock;
+  height: 20; /* Mantiene la relación de aspecto automáticamente */
+}
+
+.menu
+{
+  color: white;  
+}
+.banner
+{
+
+
+}
+
+.slide_texto
+{
+  width: 500;
+  position: relative;
+  margin:  0 10 50 10;
+}
+
+.slide_texto p
+{
+  width: 500;
+  font-size: 30px;
+  text-align: left;
+}
+
+.slide_texto div 
+{
+  
+  margin: 40 0 0 0 ;
+}
+
+.slide_img img
+{
+  min-width: 500;
+  filter: blur(5px); 
+ 
+}
+
+
+/* Estilos para móviles */
+@media only screen and (max-width: 978px) 
+{
+  
+.Navbar_div {
+  margin: 0 0 0 0;
+}
+
+.logo_imagen {
+  position: innerblock;
+  height: 20; /* Mantiene la relación de aspecto automáticamente */
+}
+
+.menu
+{
+  color: white;  
+}
+.banner
+{
+
+}
+
+.slide_movil
+{
+  display: block;
+ 
+}
+
+.slide_web
+{
+  display: none;
+ 
+}
+
+}
+}
+
